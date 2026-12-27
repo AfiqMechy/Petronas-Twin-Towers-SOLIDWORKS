@@ -22,4 +22,5 @@ release/*.STL
 
 # Superseded draft drawings from earlier build passes
 Petronas_Twin_Towers_Blueprint.*
+Petronas_Twin_Towers_P*_Blueprint.*
 *.DXF
