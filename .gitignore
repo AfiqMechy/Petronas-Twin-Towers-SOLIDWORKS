@@ -1,0 +1,25 @@
+# SOLIDWORKS temporary, lock & journal files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.tmp
+*.bak
+*.lck
+swxJRNL.swj
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Intermediate scratch renders (curated portfolio gallery lives in docs/images/)
+renders/
+
+# Avoid duplicating native CAD files inside release/ (native parts live in repo root; release/ tracks the verified AP214 STEP)
+release/*.SLDPRT
+release/*.SLDASM
+release/*.STL
+
+# Superseded draft drawings from earlier build passes
+Petronas_Twin_Towers_Blueprint.*
+Petronas_Twin_Towers_Portfolio_Blueprint.DXF
