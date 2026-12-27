@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Blueprint-2--Page%20A3%20PDF-5C4B8A?style=flat-square" alt="A3 Blueprint PDF">
 </p>
 
-A portfolio-grade, research-verified **SOLIDWORKS 2026** architectural and structural 3D CAD assembly of Kuala Lumpur's iconic **Petronas Twin Towers & Suria KLCC Podium**, modeled at **1:1000 engineering scale (`1 mm = 1 m`)**.
+A detailed, research-verified **SOLIDWORKS 2026** architectural and structural 3D CAD assembly of Kuala Lumpur's iconic **Petronas Twin Towers & Suria KLCC Podium**, modeled at **1:1000 engineering scale (`1 mm = 1 m`)**.
 
 Every major architectural and structural element is modeled faithfully from César Pelli's design and real KLCC site orientation — including the *Rub el Hizb* 8-pointed Islamic star floor plan with semicircular infill lobes, internal 88-floor reinforced-concrete structural core and 16 tapered perimeter columns, forward-facing 44-storey flat-roofed Bustles, flush two-hinged V-arch Skybridge, steeply tapered faceted Level 88 Star Crowns with low-mounted 14-ring spherical "Ring Balls", sweeping curved Jalan Ampang entrance concourse, and the 16-ribbed Suria KLCC Centre Court skylight dome.
 
@@ -31,8 +31,20 @@ Every major architectural and structural element is modeled faithfully from Cés
 | ![Skybridge & Bustles Close-Up](docs/images/07_closeup_skybridge_and_bustles.png) | ![Pinnacle & 14-Ring Ball Close-Up](docs/images/08_closeup_pinnacle_14ring_sphere.png) |
 | **Close-Up: Curved Jalan Ampang Concourse & 16-Rib Dome** | **Close-Up: 44F Bustle Cladding & Semicircular Base Canopy** |
 | ![Concourse & Suria Dome Close-Up](docs/images/09_closeup_concourse_and_suria_dome.png) | ![Bustle Base & Canopy Close-Up](docs/images/10_closeup_bustle_base_and_canopy.png) |
-| **`Portfolio_Cutaway` Configuration (44–88F Interior Core)** | **Standalone 88-Floor RC Structural Skeleton** |
-| ![Portfolio Cutaway](docs/images/11_portfolio_cutaway_isometric.png) | ![88F Structural Skeleton](docs/images/12_structural_skeleton_88f.png) |
+| **Upper Structural Cutaway (44–88F Interior Core)** | **Standalone 88-Floor RC Structural Skeleton** |
+| ![Upper Cutaway Isometric](docs/images/11_cutaway_isometric.png) | ![88F Structural Skeleton](docs/images/12_structural_skeleton_88f.png) |
+
+---
+
+## Engineering Blueprint Drawings (2-Sheet A3)
+
+| Sheet 1 — Front & Side Elevations, Isometric & BOM (`drawing.png`) |
+| :---: |
+| ![Engineering Drawing Sheet 1](docs/images/drawing.png) |
+
+| Sheet 2 — Top Plan, 1.75:1 Skybridge Detail, Cutaway & 88F Skeleton (`drawing_sheet2.png`) |
+| :---: |
+| ![Engineering Drawing Sheet 2](docs/images/drawing_sheet2.png) |
 
 ---
 
@@ -42,8 +54,8 @@ Every major architectural and structural element is modeled faithfully from Cés
 1. **Clone or download** this repository (`Code` -> `Download ZIP` or `git clone https://github.com/AfiqMechy/Petronas-Twin-Towers-SOLIDWORKS.git`).
 2. Keep all `.SLDPRT` files in the **same folder** as `Petronas_Twin_Towers.SLDASM` so assembly mates and references resolve automatically.
 3. Open **`Petronas_Twin_Towers.SLDASM`** in **SOLIDWORKS 2026** (or newer):
-   - Switch between **`Default`** (full sealed architectural exterior) and **`Portfolio_Cutaway`** (Tower 1 full exterior + Tower 2 upper 44–88F structural cutaway exposing the internal core and columns) via the **ConfigurationManager** tab.
-   - Open **`Petronas_Twin_Towers_Portfolio_Blueprint.SLDDRW`** for the editable 2-sheet A3 architectural/structural drawing with live BOM.
+   - Switch between **`Default`** (full sealed architectural exterior) and the **upper cutaway** configuration (Tower 1 full exterior + Tower 2 upper 44–88F structural cutaway exposing the internal core and columns) via the **ConfigurationManager** tab.
+   - Open **`Petronas_Twin_Towers_Engineering_Blueprint.SLDDRW`** for the editable 2-sheet A3 architectural/structural drawing with live BOM.
 
 ### Option 2 — Open in Any Other CAD Software (STEP AP214)
 Don't have SOLIDWORKS? Import the verified neutral B-Rep assembly:
@@ -51,7 +63,8 @@ Don't have SOLIDWORKS? Import the verified neutral B-Rep assembly:
 - Compatible with **FreeCAD**, **Autodesk Fusion**, **Inventor**, **Siemens NX**, **PTC Creo**, **Onshape**, **CATIA**, **Rhino 3D**, and **Blender** (via CAD importer).
 
 ### Option 3 — View Blueprints Instantly (No CAD Required)
-- **2-Page Large-Scale A3 Blueprint PDF**: [`Petronas_Twin_Towers_Portfolio_Blueprint.PDF`](Petronas_Twin_Towers_Portfolio_Blueprint.PDF) — renders directly in GitHub or any PDF viewer (Elevations, Isometric, BOM, Top Plan, `1.75:1` Skybridge Detail, Upper Cutaway, and 88-Floor Concrete Skeleton).
+- **2-Page Large-Scale A3 Blueprint PDF**: [`Petronas_Twin_Towers_Engineering_Blueprint.PDF`](Petronas_Twin_Towers_Engineering_Blueprint.PDF) — renders directly in GitHub or any PDF viewer (Elevations, Isometric, BOM, Top Plan, `1.75:1` Skybridge Detail, Upper Cutaway, and 88-Floor Concrete Skeleton).
+- **High-Resolution Drawing Images**: [`docs/images/drawing.png`](docs/images/drawing.png) (Sheet 1) and [`docs/images/drawing_sheet2.png`](docs/images/drawing_sheet2.png) (Sheet 2).
 - **Interactive HTML Blueprint**: Open [`docs/interactive_blueprint.html`](docs/interactive_blueprint.html) locally in any web browser.
 
 ---
@@ -76,18 +89,18 @@ Don't have SOLIDWORKS? Import the verified neutral B-Rep assembly:
 
 ```text
 petronas_twin_towers_sw/
-├── Petronas_Twin_Towers.SLDASM                      # Master SOLIDWORKS assembly (Default & Portfolio_Cutaway configs)
-├── Petronas_Tower_Facade.SLDPRT                     # Sealed Rub el Hizb cladding, 44F Bustles, Star Crown & per-tower configs
-├── Petronas_Tower_Structure.SLDPRT                  # 88F RC core, 16 tapered columns, outriggers, L29 corbels & 14-ring spire
-├── Petronas_Skybridge.SLDPRT                        # Flush 2-hinged V-arch double-deck Skybridge with portal bezels
-├── Petronas_Raft_Foundation.SLDPRT                  # Flat display plinth, curved concourse, Bustle canopies & 16-rib Suria Dome
-├── Petronas_Twin_Towers_Portfolio_Blueprint.SLDDRW  # 2-sheet A3 SOLIDWORKS blueprint drawing
-├── Petronas_Twin_Towers_Portfolio_Blueprint.PDF     # Ready-to-view 2-page A3 architectural & structural blueprint
+├── Petronas_Twin_Towers.SLDASM                        # Master SOLIDWORKS assembly (Default & Upper Cutaway configs)
+├── Petronas_Tower_Facade.SLDPRT                       # Sealed Rub el Hizb cladding, 44F Bustles, Star Crown & per-tower configs
+├── Petronas_Tower_Structure.SLDPRT                    # 88F RC core, 16 tapered columns, outriggers, L29 corbels & 14-ring spire
+├── Petronas_Skybridge.SLDPRT                          # Flush 2-hinged V-arch double-deck Skybridge with portal bezels
+├── Petronas_Raft_Foundation.SLDPRT                    # Flat display plinth, curved concourse, Bustle canopies & 16-rib Suria Dome
+├── Petronas_Twin_Towers_Engineering_Blueprint.SLDDRW  # 2-sheet A3 SOLIDWORKS blueprint drawing
+├── Petronas_Twin_Towers_Engineering_Blueprint.PDF     # Ready-to-view 2-page A3 architectural & structural blueprint
 ├── release/
-│   └── Petronas_Twin_Towers.STEP                    # Verified ISO-10303-214 (AP214) neutral 3D exchange model
+│   └── Petronas_Twin_Towers.STEP                      # Verified ISO-10303-214 (AP214) neutral 3D exchange model
 ├── docs/
-│   ├── interactive_blueprint.html                   # Standalone interactive web blueprint viewer
-│   └── images/                                      # 12 high-resolution (1920×1200) SOLIDWORKS studio renders
+│   ├── interactive_blueprint.html                     # Standalone interactive web blueprint viewer
+│   └── images/                                        # 12 studio renders (1920×1200) + drawing.png & drawing_sheet2.png
 ├── .gitignore
 └── README.md
 ```

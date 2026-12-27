@@ -12,7 +12,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-# Intermediate scratch renders (curated portfolio gallery lives in docs/images/)
+# Intermediate scratch renders (curated gallery lives in docs/images/)
 renders/
 
 # Avoid duplicating native CAD files inside release/ (native parts live in repo root; release/ tracks the verified AP214 STEP)
@@ -22,4 +22,4 @@ release/*.STL
 
 # Superseded draft drawings from earlier build passes
 Petronas_Twin_Towers_Blueprint.*
-Petronas_Twin_Towers_Portfolio_Blueprint.DXF
+*.DXF
